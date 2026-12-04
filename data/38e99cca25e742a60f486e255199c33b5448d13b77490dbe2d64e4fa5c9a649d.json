@@ -1,6 +1,6 @@
 {
   "student_hash": "38e99cca25e742a60f486e255199c33b5448d13b77490dbe2d64e4fa5c9a649d",
-  "last_updated": "2026-12-03T15:22:45.389262+00:00",
+  "last_updated": "2026-12-04T12:55:39.798627+00:00",
   "course": "IV",
   "base": 1.0,
   "earned": 0.0,
@@ -20,6 +20,39 @@
       "reason": "SO1 49.4 h late",
       "needed": 3.0,
       "note": "Needed 3, had 1: no bonus"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "SPENT",
+      "delta": 0.0,
+      "reason": "SO2 2.2 h late",
+      "needed": 1.0,
+      "note": "Needed 1, had 0: no bonus"
     }
-  ]
+  ],
+  "bonus": {
+    "state": "lost",
+    "items": [
+      {
+        "code": "SO1",
+        "state": "lost",
+        "text": "Handed in late, and your tokens didn't cover the whole delay"
+      },
+      {
+        "code": "SO2",
+        "state": "lost",
+        "text": "Handed in late, and your tokens didn't cover the whole delay"
+      },
+      {
+        "code": "SO3",
+        "state": "open",
+        "text": "Not checked yet"
+      },
+      {
+        "code": "SO4",
+        "state": "open",
+        "text": "Not checked yet"
+      }
+    ]
+  }
 }

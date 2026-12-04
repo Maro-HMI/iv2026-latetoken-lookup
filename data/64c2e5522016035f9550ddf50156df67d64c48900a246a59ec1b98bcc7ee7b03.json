@@ -1,17 +1,50 @@
 {
   "student_hash": "64c2e5522016035f9550ddf50156df67d64c48900a246a59ec1b98bcc7ee7b03",
-  "last_updated": "2026-12-03T15:22:45.389262+00:00",
+  "last_updated": "2026-12-04T12:55:39.798627+00:00",
   "course": "IV",
   "base": 1.0,
   "earned": 0.0,
-  "spent": 0,
-  "balance": 1.0,
+  "spent": 1.0,
+  "balance": 0.0,
   "transactions": [
     {
       "date": "2026-11-09",
       "type": "BASE",
       "delta": 1.0,
       "reason": "Starting allocation"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "SPENT",
+      "delta": -1.0,
+      "reason": "SO2 not handed in",
+      "needed": 2.0,
+      "note": "Needed 2, had 1: no bonus"
     }
-  ]
+  ],
+  "bonus": {
+    "state": "lost",
+    "items": [
+      {
+        "code": "SO1",
+        "state": "open",
+        "text": "Not passed. Hand in a corrected version by Tue 8 Dec, 14:10 to keep the bonus"
+      },
+      {
+        "code": "SO2",
+        "state": "lost",
+        "text": "Not handed in, and your tokens no longer cover the delay"
+      },
+      {
+        "code": "SO3",
+        "state": "open",
+        "text": "Not checked yet"
+      },
+      {
+        "code": "SO4",
+        "state": "open",
+        "text": "Not checked yet"
+      }
+    ]
+  }
 }

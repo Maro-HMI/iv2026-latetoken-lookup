@@ -1,6 +1,6 @@
 {
   "student_hash": "93c99c52c38d806a60f308ab396afd976fdecf47f47f9d76bcf3d624a7f8c977",
-  "last_updated": "2026-12-03T15:22:45.389262+00:00",
+  "last_updated": "2026-12-04T12:55:39.798627+00:00",
   "course": "IV",
   "base": 1.0,
   "earned": 0.0,
@@ -13,5 +13,30 @@
       "delta": 1.0,
       "reason": "Starting allocation"
     }
-  ]
+  ],
+  "bonus": {
+    "state": "open",
+    "items": [
+      {
+        "code": "SO1",
+        "state": "open",
+        "text": "Corrected version handed in, waiting for the result"
+      },
+      {
+        "code": "SO2",
+        "state": "open",
+        "text": "Handed in, waiting for the result"
+      },
+      {
+        "code": "SO3",
+        "state": "open",
+        "text": "Not checked yet"
+      },
+      {
+        "code": "SO4",
+        "state": "open",
+        "text": "Not checked yet"
+      }
+    ]
+  }
 }

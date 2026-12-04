@@ -1,11 +1,11 @@
 {
   "student_hash": "ddac6261e4dbf614fe511775c2eaa36480a7f8d15de17cae446b6e0d7ac3f090",
-  "last_updated": "2026-12-03T15:22:45.389262+00:00",
+  "last_updated": "2026-12-04T12:55:39.798627+00:00",
   "course": "IV",
   "base": 1.0,
   "earned": 0.5,
-  "spent": 0,
-  "balance": 1.5,
+  "spent": 1.0,
+  "balance": 0.5,
   "transactions": [
     {
       "date": "2026-11-09",
@@ -18,6 +18,37 @@
       "type": "EARNED",
       "delta": 0.5,
       "reason": "Wooclap L2"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "SPENT",
+      "delta": -1.0,
+      "reason": "SO2 22.6 h late"
     }
-  ]
+  ],
+  "bonus": {
+    "state": "open",
+    "items": [
+      {
+        "code": "SO1",
+        "state": "open",
+        "text": "Not passed. Hand in a corrected version by Tue 8 Dec, 14:10 to keep the bonus"
+      },
+      {
+        "code": "SO2",
+        "state": "open",
+        "text": "Handed in, waiting for the result"
+      },
+      {
+        "code": "SO3",
+        "state": "open",
+        "text": "Not checked yet"
+      },
+      {
+        "code": "SO4",
+        "state": "open",
+        "text": "Not checked yet"
+      }
+    ]
+  }
 }

@@ -1,6 +1,6 @@
 {
   "student_hash": "b438946ee85c57cdb5e7a588e833dfa39df4a57b79825603148aeb2aba1808ab",
-  "last_updated": "2026-12-03T15:22:45.389262+00:00",
+  "last_updated": "2026-12-04T12:55:39.798627+00:00",
   "course": "IV",
   "base": 1.0,
   "earned": 0.0,
@@ -13,5 +13,30 @@
       "delta": 1.0,
       "reason": "Starting allocation"
     }
-  ]
+  ],
+  "bonus": {
+    "state": "open",
+    "items": [
+      {
+        "code": "SO1",
+        "state": "ok",
+        "text": "Passed in time"
+      },
+      {
+        "code": "SO2",
+        "state": "open",
+        "text": "Handed in, waiting for the result"
+      },
+      {
+        "code": "SO3",
+        "state": "open",
+        "text": "Not checked yet"
+      },
+      {
+        "code": "SO4",
+        "state": "open",
+        "text": "Not checked yet"
+      }
+    ]
+  }
 }

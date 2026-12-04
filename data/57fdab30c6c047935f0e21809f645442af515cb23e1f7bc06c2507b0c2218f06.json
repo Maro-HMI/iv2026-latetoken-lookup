@@ -1,6 +1,6 @@
 {
   "student_hash": "57fdab30c6c047935f0e21809f645442af515cb23e1f7bc06c2507b0c2218f06",
-  "last_updated": "2026-12-03T15:22:45.389262+00:00",
+  "last_updated": "2026-12-04T12:55:39.798627+00:00",
   "course": "IV",
   "base": 1.0,
   "earned": 1.0,
@@ -25,5 +25,30 @@
       "delta": 0.5,
       "reason": "Wooclap L3"
     }
-  ]
+  ],
+  "bonus": {
+    "state": "open",
+    "items": [
+      {
+        "code": "SO1",
+        "state": "ok",
+        "text": "Passed in time"
+      },
+      {
+        "code": "SO2",
+        "state": "open",
+        "text": "Handed in, waiting for the result"
+      },
+      {
+        "code": "SO3",
+        "state": "open",
+        "text": "Not checked yet"
+      },
+      {
+        "code": "SO4",
+        "state": "open",
+        "text": "Not checked yet"
+      }
+    ]
+  }
 }

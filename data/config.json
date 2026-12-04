@@ -4,10 +4,16 @@
   "iterations": 1000000,
   "unlisted_base": 1.1,
   "start_date": "2026-11-09",
-  "last_updated": "2026-12-03T15:22:45.389262+00:00",
+  "last_updated": "2026-12-04T12:55:39.798627+00:00",
   "course": "IV",
   "cohorts": [
     "VU",
     "UT"
+  ],
+  "bonus_codes": [
+    "SO1",
+    "SO2",
+    "SO3",
+    "SO4"
   ]
 }

@@ -135,6 +135,12 @@
           <button type="button" id="clearSearchBtn" class="text-xs text-blue-600 hover:text-blue-800 font-medium transition underline underline-offset-2 shrink-0 py-1 px-1.5 -mr-1 rounded hover:bg-blue-100/60">Look up another ID</button>
         </div>
 
+        <!-- Data freshness -->
+        <div class="bg-white border border-slate-200 rounded-lg px-3.5 py-2.5 text-xs text-slate-600 flex items-start space-x-2">
+          <svg class="w-4 h-4 text-slate-500 shrink-0 mt-px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span><strong class="text-slate-800">Last updated: <span id="recordUpdated">unknown</span>.</strong> This page is updated about twice a week, so a recent hand-in, grade or Wooclap may not show yet.</span>
+        </div>
+
         <!-- Bookmark Tip -->
         <div class="bg-amber-50/70 border border-amber-200/80 rounded-lg px-3.5 py-2.5 text-xs text-amber-900 flex items-center space-x-2">
           <svg class="w-4 h-4 text-amber-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -193,6 +199,17 @@
             <div id="ledger" class="space-y-1 max-h-64 overflow-y-auto pr-1 text-xs font-mono scrollbar-thin"></div>
           </div>
         </div>
+
+        <!-- Sign-off bonus -->
+        <div id="bonusCard" class="bg-white border border-slate-200 rounded-xl p-4 sm:p-5" hidden>
+          <h4 class="font-heading font-semibold text-slate-900 text-sm mb-3">Sign-off bonus (+0.5)</h4>
+          <div id="bonusSummary" class="rounded-lg border px-3.5 py-2.5 text-xs mb-3"></div>
+          <ul id="bonusItems" class="space-y-1 mb-3"></ul>
+          <div id="bonusTokens" class="hidden bg-blue-50/70 border border-blue-200 rounded-lg px-3.5 py-2.5 text-xs text-blue-900 mb-3">
+            <strong>Your late tokens still count.</strong> Keep earning them in the Wooclaps (up to L9). They give you extra time on A1, and every whole token you have left at the end adds +0.1 to your final grade. Late sign-offs still use tokens automatically, so hand in the remaining ones on time to save your tokens.
+          </div>
+          <p class="text-[11px] text-slate-500 leading-snug">The bonus needs all four sign-offs handed in on time (by the deadline, or within your late tokens) and passed. If a sign-off fails, hand in a corrected version within one week after the result is posted on Canvas, and no later than Sat 23 Jan. Based on Canvas at the last update; Osiris is the official record of your final grade.</p>
+        </div>
       </div>
 
       <!-- Policy Info -->
@@ -210,7 +227,7 @@
               <svg class="w-3.5 h-3.5 text-blue-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               <span>+24 h per token</span>
             </span>
-            For SO1–SO4 and A1, not A2. Every started 24 h costs one whole token, used automatically. If your tokens don't cover the whole delay, none are used.
+            For SO1–SO4 and A1, not A2. Every started 24 h costs one whole token, used automatically. If your tokens don't cover the whole delay, they are still used up.
           </div>
           <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200/80">
             <span class="font-semibold text-slate-800 flex items-center space-x-1.5 mb-1">
@@ -222,7 +239,7 @@
           <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200/80">
             <span class="font-semibold text-slate-800 flex items-center space-x-1.5 mb-1">
               <svg class="w-3.5 h-3.5 text-amber-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-              <span>Grade bonus</span>
+              <span>Leftover tokens</span>
             </span>
             Each whole token left at the end of the course adds +0.1 to your final grade. Half tokens don't count.
           </div>
