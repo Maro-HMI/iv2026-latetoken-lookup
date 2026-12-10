@@ -1,6 +1,6 @@
 {
   "student_hash": "7fb2a1b11e3ffb19633431552b6f356dc3e79c816cd6d859678a06ba35b6f64c",
-  "last_updated": "2026-12-04T12:55:39.798627+00:00",
+  "last_updated": "2026-12-10T14:35:30.374418+00:00",
   "course": "IV",
   "base": 1.0,
   "earned": 1.5,
@@ -44,7 +44,7 @@
       {
         "code": "SO1",
         "state": "open",
-        "text": "Not passed. Hand in a corrected version by Tue 8 Dec, 14:10 to keep the bonus"
+        "text": "Not passed. A corrected version was due by Tue 8 Dec, 14:10; not checked yet"
       },
       {
         "code": "SO2",

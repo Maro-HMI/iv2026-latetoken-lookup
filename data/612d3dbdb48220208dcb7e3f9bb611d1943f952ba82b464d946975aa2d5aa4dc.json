@@ -1,11 +1,11 @@
 {
   "student_hash": "612d3dbdb48220208dcb7e3f9bb611d1943f952ba82b464d946975aa2d5aa4dc",
-  "last_updated": "2026-12-04T12:55:39.798627+00:00",
+  "last_updated": "2026-12-10T14:35:30.374418+00:00",
   "course": "IV",
   "base": 1.0,
-  "earned": 1.5,
+  "earned": 2.0,
   "spent": 0,
-  "balance": 2.5,
+  "balance": 3.0,
   "transactions": [
     {
       "date": "2026-11-09",
@@ -30,6 +30,12 @@
       "type": "EARNED",
       "delta": 0.5,
       "reason": "Wooclap L4"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "EARNED",
+      "delta": 0.5,
+      "reason": "Wooclap L5"
     }
   ],
   "bonus": {
